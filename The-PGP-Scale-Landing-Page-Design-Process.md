@@ -6,6 +6,9 @@ I first wanted to deliver the message of the product through fancy transition so
 
 I thought of creating scroll transitions, but that is too much. I decided to have to just be a carousel with animations that users have to click to learn all the info about the product.
 
+# Graphics
+***
+
 I don't know what graphics and background to use so I use basic shapes to get an idea of the format.
 
 
