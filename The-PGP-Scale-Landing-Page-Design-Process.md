@@ -8,7 +8,6 @@ I thought of creating scroll transitions, but that is too much. I decided to hav
 
 # Graphics
 ***
-
 I don't know what graphics and background to use so I use basic shapes to get an idea of the format.
 
 
