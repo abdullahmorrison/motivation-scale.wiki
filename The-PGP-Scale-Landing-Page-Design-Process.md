@@ -1,0 +1,7 @@
+Inspiration:
+- https://soundalerts.com/
+- https://sureshmurali.github.io/
+
+I first wanted to deliver the message of the product through fancy transition so that the users won't get bored before they learn how the product works. So, I thought I should make a transition-heavy site like https://sureshmurali.github.io/. 
+
+I thought of creating scroll transitions, but that is too much. I decided to have to just be a carousel with animations that users have to click to learn all the info about the product.
