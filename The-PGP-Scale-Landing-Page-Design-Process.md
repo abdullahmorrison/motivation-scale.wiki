@@ -17,5 +17,7 @@ I don't know what graphics and background to use so I use basic shapes to get an
 ![graphics example](https://i.imgur.com/wv2GCku.png)
 
 # Copy
+I create a catchy slogan
+
 I explain a problem and that this tool will solve it. Then I explain how this tool solves it.
 
