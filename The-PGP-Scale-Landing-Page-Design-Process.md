@@ -32,3 +32,5 @@ I tried copying the sharp lines of the background from layerapps.com
 
 When I did the sharp lines, I noticed there was a spot where I could add content and it would look nice so I did this
 ![](https://i.imgur.com/kLJVSF2.png)
+
+The idea is to have the scale at the bottom of the page move back and forth which would change the silhouetted image from a happy person to sad and vice versa
