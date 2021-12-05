@@ -24,7 +24,7 @@ I create a quick statement explaining the value that the product gives ("prevent
 
 I explain a problem and that this tool will solve it. Then I explain how this tool solves it.
 
-I changed the color to closer represent what I think is the color palette of this tool. Orange because red is a part of the pgp scale but is too harsh to use and orange is a good substitute. anything green doesn't look good.
+I changed the color to closer represent what I think is the color palette of this tool. Orange because red is a part of the pgp scale but is too harsh to use and orange is a good substitute. anything green doesn't look good. I also made the font size a lot larger because layerapps and soundalerts did that and it looks nice.
 
 I tried copying the sharp lines of the background from layerapps.com
 ![](https://i.imgur.com/GI8cJC6.png)
