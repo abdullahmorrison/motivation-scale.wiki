@@ -1,6 +1,7 @@
 # Ideation
 Inspiration:
 - https://soundalerts.com/
+- https://layerapps.com/
 - https://sureshmurali.github.io/
 
 I first wanted to deliver the message of the product through fancy transition so that the users won't get bored before they learn how the product works. So, I thought I should make a transition-heavy site like https://sureshmurali.github.io/. 
@@ -10,6 +11,8 @@ I thought of creating scroll transitions, but that is too much. I decided to hav
 I took the carousel idea from soundalerts.com to explain the problem that this tool fixes
 ![soundalerts carousel](https://i.imgur.com/2YEDhfQ.png)
 ![My carousel](https://i.imgur.com/zgLbnXP.png)
+
+
 
 # Graphics
 
@@ -21,3 +24,11 @@ I create a quick statement explaining the value that the product gives ("prevent
 
 I explain a problem and that this tool will solve it. Then I explain how this tool solves it.
 
+I changed the color to closer represent what I think is the color palette of this tool. Orange because red is a part of the pgp scale but is too harsh to use and orange is a good substitute. anything green doesn't look good.
+
+I tried copying the sharp lines of the background from layerapps.com
+![](https://i.imgur.com/GI8cJC6.png)
+![](https://i.imgur.com/Li2gHih.png)
+
+When I did the sharp lines, I noticed there was a spot where I could add content and it would look nice so I did this
+![](https://i.imgur.com/kLJVSF2.png)
