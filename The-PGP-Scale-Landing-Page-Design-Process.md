@@ -34,3 +34,7 @@ When I did the sharp lines, I noticed there was a spot where I could add content
 ![](https://i.imgur.com/kLJVSF2.png)
 
 The idea is to have the scale at the bottom of the page move back and forth which would change the silhouetted image from a happy person to sad and vice versa
+
+I am torn with the design so far. it looks nice but a part of me feels like it is not modern enough. it silhouette reminds me of the apple iPod commercial with people dancing as silhouettes (https://www.youtube.com/watch?v=_dSgBsCVpqo).
+
+It might be the color. Or maybe the sharp lines.
