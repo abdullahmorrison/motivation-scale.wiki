@@ -38,3 +38,7 @@ The idea is to have the scale at the bottom of the page move back and forth whic
 I am torn with the design so far. it looks nice but a part of me feels like it is not modern enough. it silhouette reminds me of the apple iPod commercial with people dancing as silhouettes (https://www.youtube.com/watch?v=_dSgBsCVpqo).
 
 It might be the color. Or maybe the sharp lines.
+
+![](https://i.imgur.com/wdIdWDZ.png)
+
+Maybe changing some colors and adding a shape behind the silhouette would improve it. It looks a little better. But it's still not there yet.
