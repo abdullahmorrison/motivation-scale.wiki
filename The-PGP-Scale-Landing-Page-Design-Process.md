@@ -47,4 +47,4 @@ It doesn't work with the scale at the bottom anymore. The colors don't work.
 
 ![](https://i.imgur.com/JL7RIrC.png)
 
-I'm thinking of fully removing the silhouette and keep the minimalism. Minimalism is feels more modern. But this design is still not there yet. I might go back to the silhouette.
+I'm thinking of fully removing the silhouette and keep the minimalism. Minimalism is feels more modern. But this design is still not there yet. I might go back to the silhouette. I would indicate change in mood by change in color of the circle.
