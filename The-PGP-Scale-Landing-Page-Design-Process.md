@@ -51,4 +51,4 @@ I'm thinking of fully removing the silhouette and keep the minimalism. Minimalis
 
 ![](https://i.imgur.com/r35qasq.png)
 
-I think I got the main hero to be at a spot that I'm happy with.
+I think I got the main hero to be at a spot that I'm happy with. The circle with animate by radiating outwards and it will change color to red and green as the slider moves back and forth.
