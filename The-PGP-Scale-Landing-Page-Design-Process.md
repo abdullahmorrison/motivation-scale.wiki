@@ -55,3 +55,6 @@ I think I got the main hero to be at a spot that I'm happy with. The circle with
 
 ![](https://i.imgur.com/bIeSs8A.png)
 Right under the hero is going to be a carousel where I will explain motivation the comes from a positive or negative source. The text seem too large I'm not sure.
+
+![](https://i.imgur.com/xfmZNZS.png)
+Added mobile download buttons to the hero because I feel that this tool is best used on mobile
