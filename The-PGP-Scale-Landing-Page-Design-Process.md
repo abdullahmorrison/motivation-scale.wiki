@@ -54,4 +54,4 @@ I'm thinking of fully removing the silhouette and keep the minimalism. Minimalis
 I think I got the main hero to be at a spot that I'm happy with. The circle with animate by radiating outwards and it will change color to red and green as the slider moves back and forth.
 
 ![](https://i.imgur.com/bIeSs8A.png)
-Right under the hero is going to be a carousel where I will explain motivation the comes from a positive or negative source.
+Right under the hero is going to be a carousel where I will explain motivation the comes from a positive or negative source. The text seem too large I'm not sure.
