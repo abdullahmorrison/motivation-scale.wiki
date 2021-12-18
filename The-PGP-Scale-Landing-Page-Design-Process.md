@@ -47,8 +47,11 @@ It doesn't work with the scale at the bottom anymore. The colors don't work.
 
 ![](https://i.imgur.com/JL7RIrC.png)
 
-I'm thinking of fully removing the silhouette and keep the minimalism. Minimalism is feels more modern. But this design is still not there yet. I might go back to the silhouette. I would indicate change in mood by change in color of the circle.
+I'm thinking of fully removing the silhouette and keep the minimalism. Minimalism feels more modern. But this design is still not there yet. I might go back to the silhouette. I would indicate a change in mood by the change in color of the circle.
 
 ![](https://i.imgur.com/r35qasq.png)
 
 I think I got the main hero to be at a spot that I'm happy with. The circle with animate by radiating outwards and it will change color to red and green as the slider moves back and forth.
+
+![](https://i.imgur.com/bIeSs8A.png)
+Right under the hero is going to be a carousel where I will explain motivation the comes from a positive or negative source.
