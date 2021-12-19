@@ -59,5 +59,5 @@ Right under the hero is going to be a carousel where I will explain motivation t
 ![](https://i.imgur.com/xfmZNZS.png)
 Added mobile download buttons to the hero because I feel that this tool is best used on mobile
 
-![](blob:https://imgur.com/fe4360e7-7445-4181-8062-532bdc2d33ce)
+![](https://i.imgur.com/JIJARkz.png)
 Made the image of the first slide of the carousel to be a literal scale that weighs the motivation sources.
