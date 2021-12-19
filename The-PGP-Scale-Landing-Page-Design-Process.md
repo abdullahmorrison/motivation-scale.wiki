@@ -61,3 +61,8 @@ Added mobile download buttons to the hero because I feel that this tool is best 
 
 ![](https://i.imgur.com/JIJARkz.png)
 Made the image of the first slide of the carousel to be a literal scale that weighs the motivation sources.
+
+![](https://i.imgur.com/8GqO3Yi.png)
+I'm thinking of making the image for the section below the carousel like this. But I might change it. It doesn't look right. Too... basic? I'm not sure.
+
+Actually, I'm think I like it now.
