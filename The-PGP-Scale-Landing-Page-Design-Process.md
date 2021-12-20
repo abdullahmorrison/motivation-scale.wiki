@@ -67,5 +67,5 @@ I'm thinking of making the image for the section below the carousel like this. B
 
 Actually, I think I like it now.
 
-![](blob:https://imgur.com/afdf9134-2e67-4d3a-a685-0c4d1bcb6990)
+![](https://i.imgur.com/nulVF0w.png)
 Under that will be the demo of the PGP Scale. I think it should be a click-through demo where you start and click arrows to see the next thing that is automatically done for them.
