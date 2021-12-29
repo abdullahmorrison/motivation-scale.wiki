@@ -1,0 +1,1 @@
+This guide explains all aspects of the PGP Scale
