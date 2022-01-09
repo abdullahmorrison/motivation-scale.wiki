@@ -1,0 +1,2 @@
+![](blob:https://imgur.com/afb46f9b-320d-4e32-89b9-57386647f051)
+I'm thinking of taking the AirBnB approach to their brand where they never explicitly state that AirBnB means Air Bed and Breakfast. I think I should keep the name to be The PGP Scale and never state the meaning unless asked.
